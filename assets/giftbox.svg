@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="480" height="360" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gift box">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="boxGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#FFD6A5" />
+      <stop offset="100%" stop-color="#FFB4A2" />
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#FF6B6B" />
+      <stop offset="100%" stop-color="#C44569" />
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="60" y="80" rx="22" ry="22" width="360" height="200" fill="url(#boxGrad)" />
+    <!-- ribbon horizontal -->
+    <rect x="60" y="150" width="360" height="40" fill="url(#ribbonGrad)" />
+    <!-- ribbon vertical -->
+    <rect x="200" y="80" width="80" height="200" fill="url(#ribbonGrad)" />
+    <!-- bow -->
+    <g transform="translate(240,140)">
+      <path d="M-20,0 C-48,-36 -8,-60 0,-38 C8,-60 48,-36 20,0 C-4,-8 -4,-8 -20,0" fill="#fff" opacity="0.06"/>
+      <path d="M-24,4 C-48,-34 -6,-66 0,-44 C6,-66 48,-34 24,4 C4,-6 4,-6 -24,4" fill="url(#ribbonGrad)" stroke="#8C1A3A" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="6" fill="#fff" opacity="0.6"/>
+    </g>
+  </g>
+  <!-- small highlights -->
+  <g opacity="0.08" fill="#fff">
+    <ellipse cx="160" cy="110" rx="40" ry="10" />
+  </g>
+</svg>
