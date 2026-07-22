@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samantha's Birthday Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page page-visible" id="hero-page">
+    <div class="hero-header">
+      <h1>Happy Birthday</h1>
+      <p class="hero-subtitle">Samantha</p>
+    </div>
+    <div class="hero-image-wrapper">
+      <img src="assets/joy.jpg" alt="Joy cover" class="hero-image">
+      <div class="hero-sparkles" aria-hidden="true"></div>
+    </div>
+    <button id="enter-btn" class="hero-button">Open your diary</button>
+  </div>
+
+  <div class="page" id="gift-page">
+    <div class="gift-screen">
+      <button id="gift-btn" class="gift-btn" aria-label="Open gift box">
+        <div class="gift-card" aria-hidden="true">
+          <span class="gift-band gift-band-vertical"></span>
+          <span class="gift-band gift-band-horizontal"></span>
+          <div class="gift-flower" aria-hidden="true">
+            <span class="flower-center"></span>
+          </div>
+        </div>
+        <span class="gift-label">Tap the gift to open</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="page" id="diary-page">
+    <div class="diary-shell">
+      <div class="diary-top">
+        <span class="diary-title">Birthday Diary</span>
+        <span class="diary-counter" id="page-counter">1 / 10</span>
+      </div>
+      <div class="photo-card" id="photo-card">
+        <img id="diary-photo" src="assets/joy.jpg" alt="Diary photo">
+      </div>
+      <blockquote id="diary-quote" class="diary-quote"></blockquote>
+      <div class="diary-actions">
+        <button id="prev-btn" class="diary-btn">Previous</button>
+        <button id="next-btn" class="diary-btn">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="audio-control">
+    <button id="audio-toggle" class="audio-toggle" type="button">Pause music</button>
+  </div>
+  <audio id="bg-music" src="audio.mp3" loop preload="auto" autoplay></audio>
+  <script src="script.js"></script>
+</body>
+</html>
